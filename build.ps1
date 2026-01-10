@@ -27,7 +27,7 @@ $upxTargets = @(
 
 foreach ($os in $oses) {
     foreach ($arch in $arches) {
-        $outfile = "$buildDir\mcc-$os-$arch"
+        $outfile = "$buildDir\mcc-$os-$arch-$version"
         if ($os -eq "windows") { $outfile += ".exe" }
 
         Write-Host "Building $outfile ..."
